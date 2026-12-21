@@ -49,3 +49,7 @@ para `VMOT`, limitação de corrente nos A4988, resistores em todos os segmentos
 LED e um circuito de E-STOP independente do firmware.
 
 **Licença:** CC0 1.0 Universal — consulte [`LICENSE`](LICENSE).
+
+## Roadmap
+
+Planned refactorings and improvements: [roadmap/](roadmap/README.md).
